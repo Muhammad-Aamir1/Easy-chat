@@ -1,0 +1,108 @@
+.ls {
+  background: #001030;
+  height: 75vh;
+  color: white;
+}
+.ls-top {
+  padding: 20px;
+}
+.ls-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.ls-nav .logo {
+  max-width: 140px;
+}
+.ls-nav .menu img {
+  max-width: 20px;
+}
+.ls-search {
+  background-color: #002670;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  margin: 20px;
+}
+.ls-search img {
+  width: 16px;
+}
+
+.ls-search input {
+  background: transparent;
+  outline: none;
+  border: none;
+  color: white;
+  font-size: 11px;
+}
+
+.ls-search input::placeholder {
+  color: #c8c8c8;
+}
+.ls-list {
+  display: flex;
+  flex-direction: column;
+  height: 70%;
+  overflow-y: scroll;
+}
+.frnds img {
+  width: 35px;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+}
+.frnds {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.frnds div {
+  display: flex;
+  flex-direction: column;
+}
+.frnds div span {
+  font-size: 11px;
+  color: #9f9f9f;
+}
+.frnds:hover {
+  background-color: #077eff;
+}
+.frnds:hover span {
+  color: white;
+}
+
+.ls-nav .menu {
+  position: relative;
+  padding: 10px 0px;
+}
+
+.menu .sub-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 130px;
+  padding: 20px;
+  border-radius: 5px;
+  background-color: white;
+  color: black;
+  display: none;
+}
+
+.menu .sub-menu p {
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.menu .sub-menu hr {
+  border: none;
+  height: 1px;
+  background: #a4a4a4;
+  margin: 8px 0px;
+}
+
+.menu:hover .sub-menu {
+  display: block;
+}
